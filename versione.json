@@ -1,0 +1,19 @@
+{
+ "v": "ae31e2d2090e",
+ "file": {
+  "icona-512.png": "0f21b655f121aa037a3f436487209f98a817b235b77acdbd621bcea751c217c5",
+  "index.html": "36ebeb19a1d3731e65d851c4544a853368c27cf5a35c606a2909a856216c2a7e",
+  "caratteri.css": "57f25757604135f36bf27e909147e788ed69d02d40db5d488d9cc754a5b1b28d",
+  "archivio.js": "342e69cd124f306773caf0b0eaf31dfc607beab9b4eeb37aefc6c33ce45efde5",
+  "manifest.webmanifest": "b6882f7e35a8463630e7ad690189d6553be1b08aa29554425601da1db32632b3",
+  "icona-192.png": "97141d245729e93aa900227ec07799219ce5c5d82b3b10e40b98de8125c412f5",
+  "config.js": "",
+  "caratteri/barlow-semi-condensed-latin-800-normal.woff2": "a4f4f353506e6c61f9070de26d34a872ab32aeb1b9b318303732c22941755666",
+  "caratteri/barlow-semi-condensed-latin-700-normal.woff2": "fb958c8c20a05552ac8a85d925d96028d52565792650e941a5fe96b6997aa5cb",
+  "caratteri/barlow-semi-condensed-latin-600-normal.woff2": "f158417e9207b5362f9b71a2fe779ce5bb836ad972f38445c3163af39d2c998d",
+  "caratteri/barlow-latin-700-normal.woff2": "2d797dd8b35dcb3413e1af9d7052b3f4f8c341a147cdcb01f4f06af80db53289",
+  "caratteri/barlow-latin-600-normal.woff2": "4b52ddd4836b592df0e4832b8286956883cdc651b015126bdd18f184b7f90cc3",
+  "caratteri/barlow-latin-400-normal.woff2": "b0a8ad37ac45f5fb22ced461576db72e44e295107aad7a9c8a7a4bad728fd03b",
+  "caratteri/barlow-latin-500-normal.woff2": "cd759df8ef9efc98fee14307b4eb5ba27f08b1f8f2f3ad2872432e25c89907a8"
+ }
+}
